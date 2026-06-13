@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; background: #f6f8fa; margin: 0; padding: 0; color: #1a1a1a; }
+  .container { max-width: 680px; margin: 0 auto; background: #ffffff; border: 1px solid #e1e4e8; border-radius: 8px; overflow: hidden; }
+  .header { background: linear-gradient(135deg, #002D72, #D50032); padding: 28px 32px; text-align: center; }
+  .header h1 { color: #ffffff; margin: 0; font-size: 26px; letter-spacing: 0.5px; }
+  .header .date { color: #e0e0e0; font-size: 14px; margin-top: 6px; }
+  .section { padding: 24px 32px; }
+  .section-title { font-size: 20px; font-weight: 700; color: #002D72; border-bottom: 3px solid #D50032; padding-bottom: 8px; margin-bottom: 18px; }
+  ul { padding-left: 0; list-style: none; }
+  ul li { margin-bottom: 18px; padding-left: 18px; position: relative; line-height: 1.5; }
+  ul li::before { content: "⚾"; position: absolute; left: 0; top: 0; }
+  .headline { font-weight: 700; font-size: 15px; color: #1a1a1a; }
+  .summary { font-size: 14px; color: #333; margin-top: 3px; }
+  .meta { font-size: 12px; color: #666; margin-top: 3px; }
+  .meta a { color: #002D72; text-decoration: none; }
+  .meta a:hover { text-decoration: underline; }
+  .tag { display: inline-block; font-size: 10px; font-weight: 700; text-transform: uppercase; padding: 2px 7px; border-radius: 3px; margin-right: 4px; }
+  .tag-injury { background: #ffeef0; color: #d73a49; }
+  .tag-trade { background: #fff8c5; color: #735c0f; }
+  .tag-performance { background: #dcffe4; color: #22863a; }
+  .tag-roster { background: #e1e4e8; color: #586069; }
+  .tag-milestone { background: #dbedff; color: #0366d6; }
+  .quote-block { background: #f6f8fa; border-left: 4px solid #002D72; padding: 12px 16px; margin-bottom: 16px; border-radius: 0 6px 6px 0; }
+  .quote-block .reporter { font-weight: 700; font-size: 14px; color: #002D72; }
+  .quote-block .quote-text { font-size: 14px; color: #333; margin-top: 4px; font-style: italic; }
+  .quote-block .quote-meta { font-size: 12px; color: #666; margin-top: 4px; }
+  .quote-block .quote-meta a { color: #002D72; text-decoration: none; }
+  .podcast { background: #002D72; color: #ffffff; padding: 28px 32px; }
+  .podcast h2 { color: #ffffff; border-bottom: 3px solid #D50032; padding-bottom: 8px; margin-top: 0; font-size: 20px; }
+  .podcast p { font-size: 15px; line-height: 1.7; color: #e8e8e8; }
+  .footer { text-align: center; padding: 18px 32px; font-size: 12px; color: #999; background: #f6f8fa; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<!-- HEADER -->
+<div class="header">
+  <h1>⚾ MLB Daily Digest</h1>
+  <div class="date">Saturday, June 13, 2026</div>
+</div>
+
+<!-- SECTION A: NEWS & UPDATES -->
+<div class="section">
+  <div class="section-title">A) News &amp; Updates</div>
+  <ul>
+
+    <li>
+      <span class="tag tag-injury">Injury</span>
+      <div class="headline">Spencer Strider Exits With Arm Soreness; MRI Reveals Sprained UCL</div>
+      <div class="summary">Strider's fastball dropped to 87-88 mph before he was pulled in the 4th inning vs. the Mets. An MRI showed a sprained ulnar collateral ligament. He's been placed on the 15-day IL with a possible Tommy John surgery decision pending evaluation by Dr. Keith Meister.</div>
+      <div class="meta"><a href="https://www.mlb.com/news/spencer-strider-exits-start-vs-mets-with-right-arm-injury">MLB.com</a> · <a href="https://www.espn.com/mlb/story/_/id/49046270/braves-rhp-spencer-strider-exits-mets-arm-soreness">ESPN</a> · <a href="https://www.foxsports.com/stories/mlb/mri-shows-damage-to-braves-ace-spencer-striders-elbow-leaving-season-in-doubt">Fox Sports</a> · June 13</div>
+    </li>
+
+    <li>
+      <span class="tag tag-injury">Injury</span>
+      <div class="headline">Aaron Judge Out 4-6 Weeks With Rib Stress Fracture; AL MVP Race Wide Open</div>
+      <div class="summary">Imaging revealed a stress fracture in Judge's right first rib — an injury he'd been managing for nearly six weeks. He hasn't played since May 31. Manager Aaron Boone says he's confident Judge will return this season. The AL MVP race is now wide open.</div>
+      <div class="meta"><a href="https://www.mlb.com/news/american-league-mvp-race-after-aaron-judge-s-injury">MLB.com</a> · <a href="https://www.espn.com/mlb/story/_/id/48974796/mlb-2026-aaron-judge-injury-new-york-yankees-trade-deadline-al-east">ESPN</a> · June 13</div>
+    </li>
+
+    <li>
+      <span class="tag tag-injury">Injury</span>
+      <div class="headline">Ohtani Sits Out With Knee Inflammation — No Structural Damage</div>
+      <div class="summary">Shohei Ohtani was held out of Friday's lineup after left knee inflammation forced him out of Thursday's game in Pittsburgh. Imaging showed no structural damage. He's day-to-day and still slated to start on the mound Wednesday vs. Tampa Bay.</div>
+      <div class="meta"><a href="https://www.espn.com/mlb/story/_/id/49044483/shohei-ohtani-not-dodgers-lineup-friday-avoids-il">ESPN</a> · <a href="https://www.si.com/mlb/dodgers/onsi/dodgers-notes-shohei-ohtani-injury-update-justin-wrobleski-leaves-start-all-star-il">SI</a> · June 13</div>
+    </li>
+
+    <li>
+      <span class="tag tag-injury">Injury</span>
+      <div class="headline">Seth Lugo Placed on Concussion IL After 106.6 mph Comebacker</div>
+      <div class="summary">The Royals pitcher was struck in the face by a line drive traveling 106.6 mph. He's experiencing headaches and increased head pressure and has been placed on the concussion injured list.</div>
+      <div class="meta"><a href="https://www.mlbtraderumors.com/2026/06/royals-place-seth-lugo-on-concussion-il.html">MLB Trade Rumors</a> · June 12</div>
+    </li>
+
+    <li>
+      <span class="tag tag-injury">Injury</span>
+      <div class="headline">Chase Dollander Expected to Undergo UCL Surgery</div>
+      <div class="summary">The Rockies' top pitching prospect will require elbow surgery after a mid-May injury hasn't healed. He faces a 12-14 month recovery, likely missing the rest of 2026 and potentially all of 2027. Sean Sullivan was promoted for his MLB debut to fill the rotation spot.</div>
+      <div class="meta"><a href="https://www.mlbtraderumors.com/2026/06/chase-dollander-expected-to-undergo-ucl-surgery.html">MLB Trade Rumors</a> · June 13</div>
+    </li>
+
+    <li>
+      <span class="tag tag-injury">Injury</span>
+      <div class="headline">Jack Flaherty Leaves Start With Left Leg Discomfort</div>
+      <div class="summary">The Tigers pitcher exited after just three innings against the Guardians due to left leg discomfort. Further evaluation is pending.</div>
+      <div class="meta"><a href="https://www.espn.com/mlb/story/_/id/49045429/tigers-flaherty-leaves-start-early-due-left-leg-discomfort">ESPN</a> · June 13</div>
+    </li>
+
+    <li>
+      <span class="tag tag-injury">Injury</span>
+      <div class="headline">Arozarena Day-to-Day; Grisham May Head to IL</div>
+      <div class="summary">Randy Arozarena exited Seattle's game with a hamstring issue, but the Mariners expect it to be minor. Separately, Trent Grisham left his game with a hamstring injury and may require an IL stint.</div>
+      <div class="meta"><a href="https://www.mlb.com/news/randy-arozarena-exits-with-apparent-leg-injury-vs-nationals">MLB.com</a> · June 13</div>
+    </li>
+
+    <li>
+      <span class="tag tag-trade">Trade Buzz</span>
+      <div class="headline">Tarik Skubal Trade Talk Heats Up Across Multiple Insiders</div>
+      <div class="summary">Jeff Passan says the Braves should "swing big" for Skubal. Jon Heyman puts the chances of a Skubal trade at 90%. Jon Morosi notes the Tigers are "not in a hurry" but will listen to offers on pending free agents. The Aug. 3 deadline looms.</div>
+      <div class="meta"><a href="https://www.espn.com/mlb/story/_/id/48958846/mlb-2026-early-trade-deadline-preview-jeff-passan-30-teams-skubal-tigers-dodgers-yankees-brewers-braves">ESPN (Passan)</a> · <a href="https://sports.yahoo.com/articles/mlb-insider-reveals-tigers-trade-191802068.html">Yahoo (Morosi)</a> · June 12-13</div>
+    </li>
+
+    <li>
+      <span class="tag tag-performance">Performance</span>
+      <div class="headline">Misiorowski's Masterpiece: 15 K's, Complete-Game 1-Hitter</div>
+      <div class="summary">Brewers starter Jacob Misiorowski struck out 15 and threw a complete-game one-hitter in a 6-0 win over the Phillies. It's being called a potential pitching performance of the year and ranks among the greatest one-hitters in MLB history.</div>
+      <div class="meta"><a href="https://www.mlb.com/news/jacob-misiorowski-hardest-strikeout-pitch-by-starter">MLB.com</a> · <a href="https://www.espn.com/mlb/story/_/id/49045874/brewers-misiorowski-strikes-15-complete-game-1-hitter">ESPN</a> · June 13</div>
+    </li>
+
+    <li>
+      <span class="tag tag-performance">Performance</span>
+      <div class="headline">Yordan Alvarez Hits Grand Slam AND 2-Run HR in the 1st Inning</div>
+      <div class="summary">Alvarez made history with six RBIs in the first inning alone — a grand slam followed by a two-run homer against the Royals. His MVP case just got louder with Judge sidelined.</div>
+      <div class="meta"><a href="https://www.mlb.com/news/yordan-alvarez-hits-grand-slam-in-two-homer-first-inning">MLB.com</a> · <a href="https://www.espn.com/mlb/story/_/id/49045544/yordan-alvarez-hits-grand-slam-2-run-hr-1st-inning-royals">ESPN</a> · June 13</div>
+    </li>
+
+    <li>
+      <span class="tag tag-milestone">Milestone</span>
+      <div class="headline">Gunnar Henderson Blasts 100th Career Home Run</div>
+      <div class="summary">The Orioles' star reached the 100-homer milestone, joining elite company in Baltimore franchise history.</div>
+      <div class="meta"><a href="https://www.mlb.com/news/gunnar-henderson-hits-career-home-run-number-100">MLB.com</a> · June 13</div>
+    </li>
+
+    <li>
+      <span class="tag tag-milestone">Milestone</span>
+      <div class="headline">Sandy Alcantara Records 1,000th Career Strikeout</div>
+      <div class="summary">The former Cy Young winner became the 5th active Dominican-born pitcher to reach 1,000 K's.</div>
+      <div class="meta"><a href="https://www.mlb.com/news/sandy-alcantara-records-his-1-000th-strikeout">MLB.com</a> · June 13</div>
+    </li>
+
+    <li>
+      <span class="tag tag-performance">Performance</span>
+      <div class="headline">First-Place White Sox Beat Dodgers 8-2, Now 19-3 in Last 22 Home Games</div>
+      <div class="summary">Miguel Vargas and Chase Meidroth led Chicago past a Dodgers team missing Ohtani. Andrew Benintendi homered. Anthony Kay (6-1) struck out seven. Roki Sasaki (3-4) got roughed up for seven runs in 4⅓ innings.</div>
+      <div class="meta"><a href="https://www.mlb.com/news/miguel-vargas-chase-meidroth-lead-white-sox-to-win-vs-dodgers">MLB.com</a> · <a href="https://www.espn.com/mlb/recap/_/gameId/401815728">ESPN</a> · June 13</div>
+    </li>
+
+    <li>
+      <span class="tag tag-performance">Performance</span>
+      <div class="headline">Bo Bichette Slugs 2 HRs as Mets Top First-Place Braves</div>
+      <div class="summary">Bichette's two-homer display — celebrated with a Spider-Man mask — powered New York over division-leading Atlanta. Mets' Francisco Lindor (calf) could return by end of June.</div>
+      <div class="meta"><a href="https://www.mlb.com/news/bo-bichette-two-homers-mets-beat-braves">MLB.com</a> · <a href="https://www.espn.com/mlb/story/_/id/49044374/mets-francisco-lindor-calf-plays-simulated-games">ESPN</a> · June 13</div>
+    </li>
+
+    <li>
+      <span class="tag tag-performance">Performance</span>
+      <div class="headline">Bryce Miller Hurls Career-High 8 Innings in Dominant Win</div>
+      <div class="summary">The Mariners' right-hander delivered what his manager called "one of the better performances we've seen all year."</div>
+      <div class="meta"><a href="https://www.mlb.com/news/bryce-miller-pitches-career-high-8-innings-in-dominant-win">MLB.com</a> · June 13</div>
+    </li>
+
+    <li>
+      <span class="tag tag-performance">Performance</span>
+      <div class="headline">Red Sox Erupt for Season-High 10 Runs at Fenway</div>
+      <div class="summary">Ceddanne Rafaela keyed a dominant home performance as Boston put up its highest run total of the season.</div>
+      <div class="meta"><a href="https://www.mlb.com/news/ceddanne-rafaela-red-sox-score-season-high-10-runs-at-fenway">MLB.com</a> · June 13</div>
+    </li>
+
+    <li>
+      <span class="tag tag-roster">Roster</span>
+      <div class="headline">Giants Name Caleb Kilian Closer; Brent Rooker to IL</div>
+      <div class="summary">San Francisco transitions from a bullpen committee to a defined closer role for Kilian. Meanwhile, Oakland's Brent Rooker lands on the IL with a knee bone bruise (his 2nd stint this year); Jacob Wilson returns from a shoulder injury.</div>
+      <div class="meta"><a href="https://www.mlbtraderumors.com/2026/06/giants-to-use-caleb-kilian-as-closer.html">MLBTR</a> · <a href="https://www.mlbtraderumors.com/2026/06/athletics-place-brent-rooker-on-il-reinstate-jacob-wilson.html">MLBTR</a> · June 12</div>
+    </li>
+
+    <li>
+      <span class="tag tag-roster">Roster</span>
+      <div class="headline">Kirk Returns From IL (3 Hits); Lawlar Back From Broken Wrist (2 RBI)</div>
+      <div class="summary">Blue Jays catcher Alejandro Kirk went 3-for-... in his first game back. D-backs SS Jordan Lawlar contributed 2 RBIs and a sensational catch upon returning from a fractured right wrist.</div>
+      <div class="meta"><a href="https://www.mlb.com/news/alejandro-kirk-reinstated-davis-schneider-recalled-daulton-varsho-on-il">MLB.com</a> · <a href="https://www.mlb.com/news/jordan-lawlar-comes-off-injured-list-after-fractured-right-wrist">MLB.com</a> · June 13</div>
+    </li>
+
+    <li>
+      <span class="tag tag-roster">Roster</span>
+      <div class="headline">Orioles Release Tommy Pham; Weston Wilson Elects Free Agency</div>
+      <div class="summary">Pham exercised an opt-out from his minor league deal after struggling at Triple-A Norfolk. Wilson cleared waivers after a DFA and chose free agency over a minor league assignment.</div>
+      <div class="meta"><a href="https://www.mlbtraderumors.com/2026/06/tommy-pham-to-opt-out-of-orioles-deal.html">MLBTR</a> · <a href="https://www.mlbtraderumors.com/2026/06/weston-wilson-elects-free-agency.html">MLBTR</a> · June 12</div>
+    </li>
+
+    <li>
+      <span class="tag tag-roster">Roster</span>
+      <div class="headline">Other Roster Moves: Marlins Sign Zach Pop; Braves Release Handley; Tigers Add Waguespack</div>
+      <div class="summary">Pop returns to Miami on a minor league deal. Atlanta released catcher Maverick Handley to make room for Hurston Waldrep's return. Detroit selected reliever Jacob Waguespack and DFA'd Zack Short.</div>
+      <div class="meta"><a href="https://www.mlbtraderumors.com/2026/06/marlins-zach-pop-agree-to-minor-league-deal.html">MLBTR</a> · June 12</div>
+    </li>
+
+  </ul>
+</div>
+
+<!-- SECTION B: REPORTER HIGHLIGHTS -->
+<div class="section" style="background: #fafbfc;">
+  <div class="section-title">B) Reporter &amp; Insider Highlights</div>
+
+  <div class="quote-block">
+    <div class="reporter">Jeff Passan — ESPN</div>
+    <div class="quote-text">"The Braves should swing big for Tarik Skubal at the trade deadline."</div>
+    <div class="summary" style="font-style: normal; margin-top: 6px; font-size: 13px;">Passan's 30-team trade deadline preview identifies Skubal as the marquee deadline piece. He also details best fits and where other stars could land before Aug. 3.</div>
+    <div class="quote-meta"><a href="https://www.espn.com/mlb/story/_/id/48958846/mlb-2026-early-trade-deadline-preview-jeff-passan-30-teams-skubal-tigers-dodgers-yankees-brewers-braves">ESPN Trade Deadline Preview</a></div>
+  </div>
+
+  <div class="quote-block">
+    <div class="reporter">Jon Heyman — MLB Network / NY Post</div>
+    <div class="quote-text">"I'd put the chances of Skubal being traded at 90%."</div>
+    <div class="summary" style="font-style: normal; margin-top: 6px; font-size: 13px;">Heyman also says the Mets are in a "tough spot" and would "do well" to sell at the deadline rather than push as buyers.</div>
+    <div class="quote-meta"><a href="https://sports.yahoo.com/videos/mlb-insider-jon-heyman-says-190024822.html">Yahoo Sports</a> · <a href="https://clutchpoints.com/mlb/new-york-mets/mets-news-jon-heyman-analyzes-do-well-sell-trade-deadline">ClutchPoints</a></div>
+  </div>
+
+  <div class="quote-block">
+    <div class="reporter">Ken Rosenthal — The Athletic</div>
+    <div class="quote-text">"Cleveland has fielded calls on catchers Bo Naylor, Cooper Ingle, and Kody Huff."</div>
+    <div class="summary" style="font-style: normal; margin-top: 6px; font-size: 13px;">Rosenthal adds that it's still early for trades — "It's just not the appropriate time just yet" — but notes the Pirates want bullpen help and the Red Sox want a right-handed bat.</div>
+    <div class="quote-meta"><a href="https://clutchpoints.com/mlb/mlb-stories/mlb-rumors-ken-rosenthal-drops-brutally-honest-take-potential-early-trades">ClutchPoints</a></div>
+  </div>
+
+  <div class="quote-block">
+    <div class="reporter">Jon Morosi — MLB Network</div>
+    <div class="quote-text">"Dillon Dingler should start in the All-Star Game. He leads all MLB catchers in WAR."</div>
+    <div class="summary" style="font-style: normal; margin-top: 6px; font-size: 13px;">Morosi also says the Tigers are "not in a hurry" to trade pending free agents, with their playoff chances climbing to 23.7% after winning 5 of 6.</div>
+    <div class="quote-meta"><a href="https://sports.yahoo.com/articles/mlb-insider-reveals-tigers-trade-191802068.html">Yahoo Sports</a></div>
+  </div>
+
+  <div class="quote-block">
+    <div class="reporter">Bob Nightengale — USA Today</div>
+    <div class="quote-text">"St. Louis is expected to trade JoJo Romero and Dustin May this summer."</div>
+    <div class="summary" style="font-style: normal; margin-top: 6px; font-size: 13px;">Nightengale also reports the Mets' front office has "no interest" in discussing trades of key veterans — New York intends to be a buyer this summer.</div>
+    <div class="quote-meta"><a href="https://sports.yahoo.com/articles/mlb-trade-rumors-roundup-latest-140000256.html">Yahoo Sports</a></div>
+  </div>
+
+  <div class="quote-block">
+    <div class="reporter">Mark Feinsand — MLB.com</div>
+    <div class="quote-text">Angels' Reid Detmers and Zach Neto could be available as trade candidates.</div>
+    <div class="summary" style="font-style: normal; margin-top: 6px; font-size: 13px;">Feinsand also identified outfielder JJ Bleday as a potential trade chip given his strong 2026 performance.</div>
+    <div class="quote-meta"><a href="https://sports.yahoo.com/articles/angels-rumors-2-la-players-165219057.html">Yahoo Sports</a></div>
+  </div>
+
+</div>
+
+<!-- SECTION C: DODGERS PODCAST SCRIPT -->
+<div class="podcast">
+  <h2>C) 🎙️ Dodgers Podcast Script</h2>
+
+  <p>Alright, Dodgers fans, let's talk about what happened last night because it was not pretty — but it's also not panic time. Not yet.</p>
+
+  <p>The big story: Shohei Ohtani sat out Friday's game against the White Sox in Chicago. Left knee inflammation. He tweaked it Thursday in Pittsburgh on a stolen base attempt during a foul ball, and the team made the smart, proactive call to pull him. The good news? Imaging came back clean. No structural damage. He's day-to-day, and Dave Roberts said the concern level is "not high." Ohtani is still on track to make his next start on the mound Wednesday against Tampa Bay. So breathe. The man who's been hitting .305 with a .946 OPS — who went 8-for-20 with three homers in his last five games before sitting — should be back in the lineup soon.</p>
+
+  <p>But without him? Rough night. The Dodgers got boat-raced 8-2 by the first-place White Sox — yes, you heard that right, the first-place White Sox. Chicago is 19-3 in their last 22 home games at The Rate. This is a real team now. Miguel Vargas — a former Dodger, by the way — hit a tiebreaking RBI double, Chase Meidroth had three hits, and Andrew Benintendi went deep.</p>
+
+  <p>On the mound, Roki Sasaki had one of his worst outings of the year. Seven runs, seven hits, just 4⅓ innings. He falls to 3-4 on the season. The Dodgers are going to need more from Sasaki as they push through the summer, especially with Justin Wrobleski also dealing with a hamstring contusion from earlier in the week. The rotation depth is going to get tested.</p>
+
+  <p>The NL West lead is still there, but when you're playing without Ohtani and your starter is getting knocked around by a team that was the worst franchise in baseball two years ago, it raises questions about the supporting cast. Santiago Espinal stepped in at DH and drove in two runs early, so credit there, but this lineup needs its franchise player back.</p>
+
+  <p>Looking at the bigger picture: the trade deadline is August 3rd, and all the insider chatter has Tarik Skubal as the top name on the market. Jeff Passan, Jon Heyman, Ken Rosenthal — they're all talking about it. The Dodgers are always in on the big fish. Could we see Skubal in Dodger blue? The front office is absolutely going to be in those conversations. Stay tuned.</p>
+
+  <p>For now, the focus is simple: get Ohtani healthy, get Sasaki back on track, and take care of business this weekend in Chicago. We'll talk tomorrow.</p>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  Generated by MLB Daily Digest Bot · Sources: MLB.com, ESPN, MLB Trade Rumors, reporter feeds · June 13, 2026
+</div>
+
+</div>
+</body>
+</html>
